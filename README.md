@@ -1,178 +1,111 @@
-# Awesome-Enterprise-Human-Capital-Management
+<div align="center">
 
-## Top Enterprise Human Capital Management Ecosystem
+![Awesome Enterprise Human Capital Management](assets/banner.svg)
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
+[![Last Updated](https://img.shields.io/badge/Updated-December%202026-blue.svg?style=flat-square)](#)
 
+</div>
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+# 🏢 Awesome Enterprise Human Capital Management (HCM)
 
-*Focused on Core HRIS & Global Employee Directories, Statutory Payroll & Benefits Engines, Talent Acquisition (ATS), Learning Management (LMS), Workforce Time & Attendance, Performance Appraisals & HR Service Delivery*  
+> **Curated List of Enterprise SaaS HCM Platforms & Open-Source HRIS, Payroll, ATS, LMS, and Workforce Management Projects**  
+> *Core HRIS & Global Employee Directories • Statutory Payroll & Benefits Engines • Talent Acquisition (ATS) • Learning Management Systems (LMS) • Workforce Time & Attendance • Performance Appraisals & HR Service Delivery (HRSD)*
 
-**Last updated: December 2026**
+This repository tracks the leading **enterprise SaaS/commercial HCM platforms** and **open-source Human Capital Management (HCM) / HRIS projects** on GitHub. Whether you are evaluating hire-to-retire cloud suites (like **Workday**, **SAP SuccessFactors**, **Oracle Fusion Cloud HCM**, **ADP**, or **Rippling**) or deploying self-hosted open-source alternatives (**Odoo HR**, **Frappe HR**, **Authentik**, **Moodle**, **Open edX**, **Kimai**, **Horilla HRMS**, **OrangeHRM**), this guide helps People Ops leaders, HR tech architects, enterprise IT teams, and full-stack developers compare features, pricing, and community adoption.
 
+---
 
+## 📑 Table of Contents
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Human Capital Management (HCM)**. These end-to-end platforms orchestrate the complete hire-to-retire employee lifecycle—uniting global Core HRIS hierarchies, multi-country statutory payroll, Applicant Tracking Systems (ATS), corporate Learning Management Systems (LMS), shift scheduling and biometric attendance, 360-degree performance reviews, and employee HR service portals.
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Examples** include ADP Enterprise HR, Workday HCM, SAP SuccessFactors, Oracle Fusion Cloud HCM, UKG Pro, Dayforce, Infor CloudSuite HCM, Cornerstone OnDemand, ServiceNow HR Service Delivery (HRSD), and Rippling (the category leaders). 
+The global **Enterprise Human Capital Management (HCM)** market is valued at approximately **$45B–$49B+ in 2026** (up from ~$27B–$35.7B in 2025, growing at ~9–10%+ CAGR), propelled by cloud migration, multi-country payroll compliance, and Agentic AI / GenAI copilots. The sector exhibits a **concentrated core / fragmented edge** dynamic: the enterprise core is heavily concentrated among a handful of dominant suites (**Oracle**, **SAP**, **ADP**, **Workday**, **UKG**) controlling over 50% of enterprise market share, while the broader HR tech landscape remains moderately fragmented with hundreds of specialized point solutions undergoing steady M&A consolidation.
 
+---
 
+## ☁️ SaaS/Hosted Platforms
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, full-stack open-source HCM & HRIS suites (Frappe HR, Horilla HRMS, OrangeHRM, IceHrm, Odoo HR), enterprise Learning Management Systems (Moodle, Open edX, Chamilo), Applicant Tracking Systems (OpenCATS, CandidATS), workforce time & payroll engines (Kimai, Payroll Engine), and HR helpdesk/identity automators (Frappe Helpdesk, GLPI, Authentik) — ideal for People Ops leaders, HR tech architects, enterprise IT teams, and full-stack developers.
+*Sorted descending by company size (annual revenue / market valuation).*
 
+| Platform | Company Size (Revenue / Valuation) | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Fusion Cloud HCM](https://oracle.com)** | **$67.4B** FY26 revenue (~$370B–$470B+ market cap) | Complete cloud HR suite uniting global HR, workforce management, payroll, talent management, HR Help Desk, and embedded generative AI across the employee lifecycle. | $15.00 PEPM list price for HCM Base Cloud Service (500–1,000 user minimum) | No free tier or self-service free trial; guided demo & Proof of Concept (PoC) via sales only |
+| **[SAP SuccessFactors](https://sap.com)** | **~$41.6B** FY25 revenue (~$230B–$245B market cap) | Global enterprise HCM platform delivering Employee Central Core HR, localized payroll across 100+ countries, recruiting, performance/goals, learning, and SAP S/4HANA ERP integration. | Starts at ~$4–$8 PEPM (high-volume Employee Central); full suite ~$28–$38 PEPM | 30-day free trial (shared tenant with sample data only; excludes admin/config, integrations & Joule AI) |
+| **[ADP Enterprise HR](https://adp.com)** | **~$21.95B** FY26 revenue (~$115B–$120B market cap) | Enterprise-scale Human Capital Management platform built for large complex organizations unifying Core HR, global payroll, tax compliance, benefits administration, and workforce analytics. | ~$23–$30 PEPM (mid-market Workforce Now baseline); Enterprise HR is quote-only based on headcount & modules | No free tier or self-service free trial; guided sales demo & sandbox available on request |
+| **[ServiceNow HR Service Delivery (HRSD)](https://servicenow.com)** | **~$15.4B** TTM 2026 revenue (~$80B–$90B market cap) | Enterprise employee experience and case management platform automating cross-departmental onboarding, lifecycle journeys, HR knowledge bases, and employee service portals. | ~$120–$180 per HR fulfiller/month (estimated; general employee requesters excluded) | No free trial for enterprise HRSD; free Developer Instances available via ServiceNow Developer Program (non-production, limited HRSD) |
+| **[Workday HCM](https://workday.com)** | **$9.55B** FY26 revenue (~$38B–$46B market cap) | Cloud-native enterprise HCM suite combining global human resources, payroll, workforce planning, skills cloud, compensation, and embedded People Analytics in a single object-based architecture. | ~$35–$100+ PEPM (estimated core HCM; multi-year contracts, billed annually) | No free tier or free trial for core HCM (30-day free trial available only for Workday Adaptive Planning) |
+| **[UKG Pro](https://ukg.com)** | **~$3.6B–$4.7B** est. annual revenue (Private, Hellman & Friedman) | Enterprise HCM and workforce management platform renowned for people-first HR, global payroll, complex shift scheduling, HR service delivery, and employee sentiment intelligence. | ~$18–$30 PEPM baseline HCM/payroll (~$28–$38+ PEPM with WFM & talent) | No free tier or self-service free trial; custom demo via sales consultation only |
+| **[Infor CloudSuite HCM](https://infor.com)** | **~$3.0B–$3.2B** est. annual revenue (~$10B–$13B valuation, Koch Industries) | Industry-tailored cloud Human Capital Management suite offering Global HR, talent science behavioral assessments, workforce scheduling, and transition management. | ~$100–$350+ PEPM (estimated enterprise cloud suite depending on role mix & volume) | No free tier or self-service free trial; customized product demo via sales or partners only |
+| **[Dayforce (formerly Ceridian)](https://dayforce.com)** | **~$1.9B+** FY26 revenue (Private, Thoma Bravo LBO) | Unified cloud HCM platform powered by a single continuous-calculation engine combining HR, real-time payroll, benefits, workforce management, and talent acquisition. | ~$22–$31 PEPM plus base platform fee | No free tier or self-service free trial; guided sales demo & scoping quote only |
+| **[Rippling](https://rippling.com)** | **$1.0B+** ARR (2026) / **$16.8B** valuation (Series G) | Unified Workforce Management platform connecting Core HRIS, global EOR/payroll, benefits, IT device/app provisioning (Supergroups), and corporate spend management on one employee graph. | Starts at $8 PEPM (core HR platform) plus mandatory monthly base fee | No standard free trial for core HR/payroll; 6 months free for eligible US venture-backed startups |
+| **[Cornerstone OnDemand](https://cornerstoneondemand.com)** | **~$700M–$750M** est. annual revenue ($5.2B buyout valuation, Clearlake Capital) | Enterprise talent management and Learning Management System (LMS) leader specializing in workforce skills intelligence, compliance training, content subscriptions, and performance development. | $3.50–$8.00 PEPM (standalone LMS); $8.00–$25+ PEPM (full talent suite; ~500+ seat minimum) | No free tier or self-service free trial; guided custom demo via sales only |
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+## 🛠️ Open-Source GitHub Projects
 
+*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
 
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-| Platform | Description | Starting Price | Free Tier / Trial Limits |
-| :--- | :--- | :--- | :--- |
-| **[ADP Enterprise HR](https://adp.com)** | Enterprise-scale Human Capital Management platform built for large complex organizations unifying Core HR, global payroll, tax compliance, benefits administration, and workforce analytics. | ~$23–$30 PEPM (mid-market Workforce Now baseline); Enterprise HR is quote-only based on headcount & modules | No free tier or self-service free trial; guided sales demo & sandbox available on request |
-| **[Workday HCM](https://workday.com)** | Cloud-native enterprise HCM suite combining global human resources, payroll, workforce planning, skills cloud, compensation, and embedded People Analytics in a single object-based architecture. | ~$35–$100+ PEPM (estimated core HCM; multi-year contracts, billed annually) | No free tier or free trial for core HCM (30-day free trial available only for Workday Adaptive Planning) |
-| **[SAP SuccessFactors](https://sap.com)** | Global enterprise HCM platform delivering Employee Central Core HR, localized payroll across 100+ countries, recruiting, performance/goals, learning, and SAP S/4HANA ERP integration. | Starts at ~$4–$8 PEPM (high-volume Employee Central); full suite ~$28–$38 PEPM | 30-day free trial (shared tenant with sample data only; excludes admin/config, integrations & Joule AI) |
-| **[Oracle Fusion Cloud HCM](https://oracle.com)** | Complete cloud HR suite uniting global HR, workforce management, payroll, talent management, HR Help Desk, and embedded generative AI across the employee lifecycle. | $15.00 PEPM list price for HCM Base Cloud Service (500–1,000 user minimum) | No free tier or self-service free trial; guided demo & Proof of Concept (PoC) via sales only |
-| **[UKG Pro](https://ukg.com)** | Enterprise HCM and workforce management platform renowned for people-first HR, global payroll, complex shift scheduling, HR service delivery, and employee sentiment intelligence. | ~$18–$30 PEPM baseline HCM/payroll (~$28–$38+ PEPM with WFM & talent) | No free tier or self-service free trial; custom demo via sales consultation only |
-| **[Dayforce (formerly Ceridian)](https://dayforce.com)** | Unified cloud HCM platform powered by a single continuous-calculation engine combining HR, real-time payroll, benefits, workforce management, and talent acquisition. | ~$22–$31 PEPM plus base platform fee | No free tier or self-service free trial; guided sales demo & scoping quote only |
-| **[Infor CloudSuite HCM](https://infor.com)** | Industry-tailored cloud Human Capital Management suite offering Global HR, talent science behavioral assessments, workforce scheduling, and transition management. | ~$100–$350+ PEPM (estimated enterprise cloud suite depending on role mix & volume) | No free tier or self-service free trial; customized product demo via sales or partners only |
-| **[Cornerstone OnDemand](https://cornerstoneondemand.com)** | Enterprise talent management and Learning Management System (LMS) leader specializing in workforce skills intelligence, compliance training, content subscriptions, and performance development. | $3.50–$8.00 PEPM (standalone LMS); $8.00–$25+ PEPM (full talent suite; ~500+ seat minimum) | No free tier or self-service free trial; guided custom demo via sales only |
-| **[ServiceNow HR Service Delivery (HRSD)](https://servicenow.com)** | Enterprise employee experience and case management platform automating cross-departmental onboarding, lifecycle journeys, HR knowledge bases, and employee service portals. | ~$120–$180 per HR fulfiller/month (estimated; general employee requesters excluded) | No free trial for enterprise HRSD; free Developer Instances available via ServiceNow Developer Program (non-production, limited HRSD) |
-| **[Rippling](https://rippling.com)** | Unified Workforce Management platform connecting Core HRIS, global EOR/payroll, benefits, IT device/app provisioning (Supergroups), and corporate spend management on one employee graph. | Starts at $8 PEPM (core HR platform) plus mandatory monthly base fee | No standard free trial for core HR/payroll; 6 months free for eligible US venture-backed startups |
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Frappe HR (`frappe/hrms`)](https://github.com)**  
-
-  Flagship open-source, modern enterprise HCM suite covering Core HR, recruitment/ATS, shift & biometric attendance, leave management, multi-country payroll, expense claims, and 360-degree appraisals.
-
-
-
-- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com)**  
-
-  Full-featured open-source Human Resource Management System built on Python/Django offering recruitment, onboarding, attendance, leave, payroll, asset tracking, and performance OKRs.
-
-
-
-- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com)**  
-
-  Battle-tested, globally deployed open-source HRIS providing Personnel Information Management (PIM), leave/time tracking, recruitment, performance appraisals, and granular RBAC directory controls.
-
-
-
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com)**  
-
-  Comprehensive open-source HR management platform supporting multi-company employee directories, attendance/timesheets, travel/expense management, recruitment, and self-service portals.
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - HR, Recruitment, Payroll & Appraisals)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting Employee Directory, Recruitment Kanban, Time Off, Appraisals, Fleet, Expense approvals, and ERP accounting in one unified database.
 
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  Open-source Identity Provider (IdP) automating Rippling-style attribute-based dynamic groups, SSO, and SCIM user provisioning/deprovisioning driven by HRIS joiner/mover/leaver events.
 
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Flagship open-source, modern enterprise HCM suite covering Core HR, recruitment/ATS, shift & biometric attendance, leave management, multi-country payroll, expense claims, and 360-degree appraisals.
 
-- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com)**  
+- **[Open edX (`openedx/edx-platform`)](https://github.com/openedx/edx-platform)** [![GitHub stars](https://img.shields.io/github/stars/openedx/edx-platform?style=social&color=white)](https://github.com/openedx/edx-platform/stargazers)  
+  Enterprise-scale open-source Learning Management System (LMS) powering corporate universities, large-scale employee upskilling, and compliance certifications.
 
-  Free, open-source Human Resource Management System written in PHP featuring performance appraisals, resource requisition, background checks, asset management, and leave workflows.
-
-
-
-- **[Moodle (`moodle/moodle`)](https://github.com)**  
-
+- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
   World's leading open-source Learning Management System (LMS) serving as a powerful self-hosted alternative to Cornerstone OnDemand for compliance training, certifications, and employee upskilling.
 
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+  Open-source IT & HR service management (ITSM/HRSD) and asset tracking platform delivering employee ticketing, SLA routing, and self-service portals.
 
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Modern open-source workforce time-tracking and timesheet management system supporting multi-team attendance, overtime rules, and payroll export integrations.
 
-- **[Open edX (`openedx/edx-platform`) & Chamilo LMS (`chamilo/chamilo-lms`)](https://github.com)**  
+- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+  Open-source employee service desk and ticketing system delivering ServiceNow HRSD-style employee case management, SLA routing, and self-service knowledge portals.
 
-  Enterprise-grade open-source online learning and corporate training platforms supporting SCORM/xAPI modules, learning paths, assessments, and completion tracking.
+- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Full-featured open-source Human Resource Management System built on Python/Django offering recruitment, onboarding, attendance, leave, payroll, asset tracking, and performance OKRs.
 
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Battle-tested, globally deployed open-source HRIS providing Personnel Information Management (PIM), leave/time tracking, recruitment, performance appraisals, and granular RBAC directory controls.
 
+- **[Chamilo LMS (`chamilo/chamilo-lms`)](https://github.com/chamilo/chamilo-lms)** [![GitHub stars](https://img.shields.io/github/stars/chamilo/chamilo-lms?style=social&color=white)](https://github.com/chamilo/chamilo-lms/stargazers)  
+  Lightweight, enterprise-ready open-source e-learning and corporate training LMS focused on rapid course authoring, skill tracking, and compliance reporting.
 
-- **[OpenCATS (`opencats/OpenCATS`) & CandidATS (`auieo/CandidATS`)](https://github.com)**  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+  Comprehensive open-source HR management platform supporting multi-company employee directories, attendance/timesheets, travel/expense management, recruitment, and self-service portals.
 
-  Leading open-source Applicant Tracking Systems (ATS) streamlining job postings, resume parsing, candidate pipelines, interview scheduling, and recruiter collaboration.
+- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+  Free, open-source Human Resource Management System written in PHP featuring performance appraisals, resource requisition, background checks, asset management, and leave workflows.
 
+---
 
+## 🤝 How to Contribute
 
-- **[Kimai (`kimai/kimai`)](https://github.com)**  
+Contributions are welcome! Please open a Pull Request to add or update entries:
+1. Keep descriptions factual, concise, and link to official websites or GitHub repositories.
+2. For SaaS platforms, include verified starting pricing, free tier/trial limits, and company size.
+3. For Open-Source projects, include the GitHub star badge (`style=social&color=white`) and maintain descending star-count order.
 
-  Popular open-source web-based time-tracking and timesheet platform featuring multi-user shift logging, overtime/break rules, project billing exports, and REST APIs.
+---
 
+## ⚠️ Disclaimer
 
-
-- **[TimeOff.Management (`timeoff-management/timeoff-management-application`)](https://github.com)**  
-
-  Clean, open-source employee vacation, PTO, and absence management web application built with Node.js featuring departmental approval workflows, holiday calendars, and team views.
-
-
-
-- **[Payroll Engine (`payroll-engine/payroll-engine`)](https://github.com)**  
-
-  Extensible open-source payroll calculation engine written in C#/.NET supporting country-agnostic wage rules, statutory tax/deduction formulas, and auditable payruns.
-
-
-
-- **[ERPNext (`frappe/erpnext`)](https://github.com)**  
-
-  Enterprise-grade open-source ERP platform pairing seamlessly with Frappe HR to connect payroll journals, employee expense claims, project timesheets, and cost centers directly to the General Ledger.
-
-
-
-- **[Frappe Helpdesk (`frappe/helpdesk`) & GLPI (`glpi-project/glpi`)](https://github.com)**  
-
-  Open-source employee service desk and ticketing systems delivering ServiceNow HRSD-style employee case management, SLA routing, and self-service knowledge portals.
-
-
-
-- **[Formbricks (`formbricks/formbricks`) & LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com)**  
-
-  Leading open-source employee engagement, eNPS pulse survey, and 360-degree feedback engines enabling People Ops teams to measure workplace sentiment privately.
-
-
-
-- **[Snipe-IT (`grokability/snipe-it`)](https://github.com)**  
-
-  Industry-standard open-source IT Asset Management (ITAM) system paired with HCM onboarding/offboarding workflows to track employee laptops, licenses, and hardware returns.
-
-
-
-- **[Authentik (`goauthentik/authentik`) & Keycloak (`keycloak/keycloak`)](https://github.com)**  
-
-  Open-source Identity Providers (IdPs) automating Rippling-style attribute-based dynamic groups, SSO, and SCIM user provisioning/deprovisioning driven by HRIS joiner/mover/leaver events.
-
-
-
-- **[Evolveum midPoint (`Evolveum/midpoint`)](https://github.com)**  
-
-  Enterprise open-source Identity Governance and Administration (IGA) platform synchronizing HRIS authoritative employee feeds with downstream enterprise roles and access reviews.
-
-
-
-- **[Outline (`outline/outline`) & BookStack (`BookStackApp/BookStack`)](https://github.com)**  
-
-  Modern open-source team knowledge bases hosting employee handbooks, HR policies, benefits guides, and onboarding SOPs with SSO authentication.
-
-
-
-- **[Apache Superset (`apache/superset`) & Metabase (`metabase/metabase`)](https://github.com)**
+All pricing, revenue, valuation, and market size figures are compiled from public filings, vendor rate cards, and independent industry analyses as of **December 2026** and are subject to change. Star counts are dynamically rendered via Shields.io.
