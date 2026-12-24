@@ -5,6 +5,7 @@
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 [![Last Updated](https://img.shields.io/badge/Updated-December%202026-blue.svg?style=flat-square)](#)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -103,6 +104,22 @@ Contributions are welcome! Please open a Pull Request to add or update entries:
 1. Keep descriptions factual, concise, and link to official websites or GitHub repositories.
 2. For SaaS platforms, include verified starting pricing, free tier/trial limits, and company size.
 3. For Open-Source projects, include the GitHub star badge (`style=social&color=white`) and maintain descending star-count order.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Human-Capital-Management&type=date&legend=top-left)](http://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Human-Capital-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring this repository! If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new Enterprise HCM platforms or open-source projects
+- 📢 **Sharing** it with your People Ops, HR Tech, and engineering networks
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
