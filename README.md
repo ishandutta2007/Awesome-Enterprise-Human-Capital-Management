@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[ADP Enterprise HR](https://adp.com)**  
-
-  Enterprise-scale Human Capital Management platform built for large complex organizations unifying Core HR, global payroll, tax compliance, benefits administration, and workforce analytics.
-
-
-
-- **[Workday HCM](https://workday.com)**  
-
-  Cloud-native enterprise HCM suite combining global human resources, payroll, workforce planning, skills cloud, compensation, and embedded People Analytics in a single object-based architecture.
-
-
-
-- **[SAP SuccessFactors](https://sap.com)**  
-
-  Global enterprise HCM platform delivering Employee Central Core HR, localized payroll across 100+ countries, recruiting, performance/goals, learning, and SAP S/4HANA ERP integration.
-
-
-
-- **[Oracle Fusion Cloud HCM](https://oracle.com)**  
-
-  Complete cloud HR suite uniting global HR, workforce management, payroll, talent management, HR Help Desk, and embedded generative AI across the employee lifecycle.
-
-
-
-- **[UKG Pro](https://ukg.com)**  
-
-  Enterprise HCM and workforce management platform renowned for people-first HR, global payroll, complex shift scheduling, HR service delivery, and employee sentiment intelligence.
-
-
-
-- **[Dayforce (formerly Ceridian)](https://dayforce.com)**  
-
-  Unified cloud HCM platform powered by a single continuous-calculation engine combining HR, real-time payroll, benefits, workforce management, and talent acquisition.
-
-
-
-- **[Infor CloudSuite HCM](https://infor.com)**  
-
-  Industry-tailored cloud Human Capital Management suite offering Global HR, talent science behavioral assessments, workforce scheduling, and transition management.
-
-
-
-- **[Cornerstone OnDemand](https://cornerstoneondemand.com)**  
-
-  Enterprise talent management and Learning Management System (LMS) leader specializing in workforce skills intelligence, compliance training, content subscriptions, and performance development.
-
-
-
-- **[ServiceNow HR Service Delivery (HRSD)](https://servicenow.com)**  
-
-  Enterprise employee experience and case management platform automating cross-departmental onboarding, lifecycle journeys, HR knowledge bases, and employee service portals.
-
-
-
-- **[Rippling](https://rippling.com)**  
-
-  Unified Workforce Management platform connecting Core HRIS, global EOR/payroll, benefits, IT device/app provisioning (Supergroups), and corporate spend management on one employee graph.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[ADP Enterprise HR](https://adp.com)** | Enterprise-scale Human Capital Management platform built for large complex organizations unifying Core HR, global payroll, tax compliance, benefits administration, and workforce analytics. | ~$23–$30 PEPM (mid-market Workforce Now baseline); Enterprise HR is quote-only based on headcount & modules | No free tier or self-service free trial; guided sales demo & sandbox available on request |
+| **[Workday HCM](https://workday.com)** | Cloud-native enterprise HCM suite combining global human resources, payroll, workforce planning, skills cloud, compensation, and embedded People Analytics in a single object-based architecture. | ~$35–$100+ PEPM (estimated core HCM; multi-year contracts, billed annually) | No free tier or free trial for core HCM (30-day free trial available only for Workday Adaptive Planning) |
+| **[SAP SuccessFactors](https://sap.com)** | Global enterprise HCM platform delivering Employee Central Core HR, localized payroll across 100+ countries, recruiting, performance/goals, learning, and SAP S/4HANA ERP integration. | Starts at ~$4–$8 PEPM (high-volume Employee Central); full suite ~$28–$38 PEPM | 30-day free trial (shared tenant with sample data only; excludes admin/config, integrations & Joule AI) |
+| **[Oracle Fusion Cloud HCM](https://oracle.com)** | Complete cloud HR suite uniting global HR, workforce management, payroll, talent management, HR Help Desk, and embedded generative AI across the employee lifecycle. | $15.00 PEPM list price for HCM Base Cloud Service (500–1,000 user minimum) | No free tier or self-service free trial; guided demo & Proof of Concept (PoC) via sales only |
+| **[UKG Pro](https://ukg.com)** | Enterprise HCM and workforce management platform renowned for people-first HR, global payroll, complex shift scheduling, HR service delivery, and employee sentiment intelligence. | ~$18–$30 PEPM baseline HCM/payroll (~$28–$38+ PEPM with WFM & talent) | No free tier or self-service free trial; custom demo via sales consultation only |
+| **[Dayforce (formerly Ceridian)](https://dayforce.com)** | Unified cloud HCM platform powered by a single continuous-calculation engine combining HR, real-time payroll, benefits, workforce management, and talent acquisition. | ~$22–$31 PEPM plus base platform fee | No free tier or self-service free trial; guided sales demo & scoping quote only |
+| **[Infor CloudSuite HCM](https://infor.com)** | Industry-tailored cloud Human Capital Management suite offering Global HR, talent science behavioral assessments, workforce scheduling, and transition management. | ~$100–$350+ PEPM (estimated enterprise cloud suite depending on role mix & volume) | No free tier or self-service free trial; customized product demo via sales or partners only |
+| **[Cornerstone OnDemand](https://cornerstoneondemand.com)** | Enterprise talent management and Learning Management System (LMS) leader specializing in workforce skills intelligence, compliance training, content subscriptions, and performance development. | $3.50–$8.00 PEPM (standalone LMS); $8.00–$25+ PEPM (full talent suite; ~500+ seat minimum) | No free tier or self-service free trial; guided custom demo via sales only |
+| **[ServiceNow HR Service Delivery (HRSD)](https://servicenow.com)** | Enterprise employee experience and case management platform automating cross-departmental onboarding, lifecycle journeys, HR knowledge bases, and employee service portals. | ~$120–$180 per HR fulfiller/month (estimated; general employee requesters excluded) | No free trial for enterprise HRSD; free Developer Instances available via ServiceNow Developer Program (non-production, limited HRSD) |
+| **[Rippling](https://rippling.com)** | Unified Workforce Management platform connecting Core HRIS, global EOR/payroll, benefits, IT device/app provisioning (Supergroups), and corporate spend management on one employee graph. | Starts at $8 PEPM (core HR platform) plus mandatory monthly base fee | No standard free trial for core HR/payroll; 6 months free for eligible US venture-backed startups |
 
 
 
