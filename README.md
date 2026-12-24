@@ -55,45 +55,45 @@ The global **Enterprise Human Capital Management (HCM)** market is valued at app
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting Employee Directory, Recruitment Kanban, Time Off, Appraisals, Fleet, Expense approvals, and ERP accounting in one unified database.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open-source Identity Provider (IdP) automating Rippling-style attribute-based dynamic groups, SSO, and SCIM user provisioning/deprovisioning driven by HRIS joiner/mover/leaver events.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Flagship open-source, modern enterprise HCM suite covering Core HR, recruitment/ATS, shift & biometric attendance, leave management, multi-country payroll, expense claims, and 360-degree appraisals.
 
-- **[Open edX (`openedx/edx-platform`)](https://github.com/openedx/edx-platform)** [![GitHub stars](https://img.shields.io/github/stars/openedx/edx-platform?style=social&color=white)](https://github.com/openedx/edx-platform/stargazers)  
+- **[Open edX (`openedx/edx-platform`)](https://github.com/openedx/edx-platform)** [![GitHub_Stars](https://img.shields.io/github/stars/openedx/edx-platform?style=social&color=white)](https://github.com/openedx/edx-platform/stargazers)  
   Enterprise-scale open-source Learning Management System (LMS) powering corporate universities, large-scale employee upskilling, and compliance certifications.
 
-- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
+- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub_Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
   World's leading open-source Learning Management System (LMS) serving as a powerful self-hosted alternative to Cornerstone OnDemand for compliance training, certifications, and employee upskilling.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Open-source IT & HR service management (ITSM/HRSD) and asset tracking platform delivering employee ticketing, SLA routing, and self-service portals.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Modern open-source workforce time-tracking and timesheet management system supporting multi-team attendance, overtime rules, and payroll export integrations.
 
-- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
   Open-source employee service desk and ticketing system delivering ServiceNow HRSD-style employee case management, SLA routing, and self-service knowledge portals.
 
-- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Full-featured open-source Human Resource Management System built on Python/Django offering recruitment, onboarding, attendance, leave, payroll, asset tracking, and performance OKRs.
 
-- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Battle-tested, globally deployed open-source HRIS providing Personnel Information Management (PIM), leave/time tracking, recruitment, performance appraisals, and granular RBAC directory controls.
 
-- **[Chamilo LMS (`chamilo/chamilo-lms`)](https://github.com/chamilo/chamilo-lms)** [![GitHub stars](https://img.shields.io/github/stars/chamilo/chamilo-lms?style=social&color=white)](https://github.com/chamilo/chamilo-lms/stargazers)  
+- **[Chamilo LMS (`chamilo/chamilo-lms`)](https://github.com/chamilo/chamilo-lms)** [![GitHub_Stars](https://img.shields.io/github/stars/chamilo/chamilo-lms?style=social&color=white)](https://github.com/chamilo/chamilo-lms/stargazers)  
   Lightweight, enterprise-ready open-source e-learning and corporate training LMS focused on rapid course authoring, skill tracking, and compliance reporting.
 
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   Comprehensive open-source HR management platform supporting multi-company employee directories, attendance/timesheets, travel/expense management, recruitment, and self-service portals.
 
-- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
   Free, open-source Human Resource Management System written in PHP featuring performance appraisals, resource requisition, background checks, asset management, and leave workflows.
 
 ---
@@ -103,7 +103,7 @@ The global **Enterprise Human Capital Management (HCM)** market is valued at app
 Contributions are welcome! Please open a Pull Request to add or update entries:
 1. Keep descriptions factual, concise, and link to official websites or GitHub repositories.
 2. For SaaS platforms, include verified starting pricing, free tier/trial limits, and company size.
-3. For Open-Source projects, include the GitHub star badge (`style=social&color=white`) and maintain descending star-count order.
+3. For Open-Source projects, include the GitHub Stars_Badge (`style=social&color=white`) and maintain descending star-count order.
 
 ---
 
@@ -125,4 +125,4 @@ Thank you for exploring this repository! If you found this curated list helpful,
 
 ## ⚠️ Disclaimer
 
-All pricing, revenue, valuation, and market size figures are compiled from public filings, vendor rate cards, and independent industry analyses as of **December 2026** and are subject to change. Star counts are dynamically rendered via Shields.io.
+All pricing, revenue, valuation, and market size figures are compiled from public filings, vendor rate cards, and independent industry analyses as of **December 2026** and are subject to change. Stars_Counts are dynamically rendered via Shields.io.
