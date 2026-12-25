@@ -55,7 +55,7 @@ The global **Enterprise Human Capital Management (HCM)** market is valued at app
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
+*Sorted descending by GitHub_Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
 - **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting Employee Directory, Recruitment Kanban, Time Off, Appraisals, Fleet, Expense approvals, and ERP accounting in one unified database.
@@ -103,7 +103,7 @@ The global **Enterprise Human Capital Management (HCM)** market is valued at app
 Contributions are welcome! Please open a Pull Request to add or update entries:
 1. Keep descriptions factual, concise, and link to official websites or GitHub repositories.
 2. For SaaS platforms, include verified starting pricing, free tier/trial limits, and company size.
-3. For Open-Source projects, include the GitHub Stars_Badge (`style=social&color=white`) and maintain descending star-count order.
+3. For Open-Source projects, include the GitHub_Stars_Badge (`style=social&color=white`) and maintain descending star-count order.
 
 ---
 
